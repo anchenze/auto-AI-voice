@@ -1,0 +1,13 @@
+{
+    "gemini_api_key": "YOUR_GEMINI_API_KEY_HERE",
+    "minimax_group_id": "YOUR_MINIMAX_GROUP_ID_HERE",
+    "minimax_api_key": "YOUR_MINIMAX_API_KEY_HERE",
+    "minimax_region": "domestic",
+    "ark_api_key": "YOUR_ARK_API_KEY_HERE",
+    "ark_model_id": "YOUR_ARK_MODEL_ID_HERE",
+    "llm_provider": "gemini",
+    "gemini_model": "Gemini 2.5 Flash",
+    "minimax_model": "speech-2.6-turbo",
+    "project_name": "我的配音项目"
+}
+

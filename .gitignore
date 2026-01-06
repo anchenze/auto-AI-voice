@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Streamlit
+.streamlit/
+
+# 敏感配置文件（包含 API Keys）
+settings.json
+
+# 输出文件（用户生成的音频）
+output/
+temp_audio/
+
+# 测试脚本
+test_script.txt
+
+# 中间输出文件
+step0_episodes.json
+step1_output.json
+step2_output.json
+step2_5_output.json
+step3_output.json
+
+# 角色配置（可能包含个人配置）
+# 如果想分享角色配置，可以注释掉下面这行
+# characters.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+新建文本文档.txt
+
+# RAR 压缩文件
+*.rar
+
+# 启动脚本（Windows 特定）
+启动_streamlit版本.bat
+
